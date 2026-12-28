@@ -1,0 +1,576 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<title>ANSYS Report</title>
+<style>
+BODY, P, TABLE, DIV.CAPTION {
+  font-family: verdana, arial, helvetica, sans-serif;
+  font-size: 95%;
+}
+H1 {
+  font-size: 1.8em;
+  font-weight: bold;
+  color: #3b577d;
+}
+H2 {
+  font-size: 1.6em;
+  font-weight: bold;
+  color: #3b577d;
+}
+H3 {
+  font-size: 1.4em;
+  font-weight: bold;
+  color: #3b577d;
+}
+H4 {
+  font-size: 1.2em;
+  font-weight: normal;
+  color: #3b577d;
+}
+H5 {
+  font-size: 1.1em;
+  font-weight: normal;
+  color: #3b577d;
+}
+H6 {
+  font-size: 1.05em;
+  font-weight: normal;
+  color: #3b577d;
+}
+P {
+  font-weight: normal;
+}
+P.Subject {
+  font-size: 1.2em;
+  font-weight: normal;
+  color: #000099;
+  text-align: center;
+}
+P.Heading {
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #000000;
+  text-align: center;
+}
+P.Title {
+  font-size: 1.0em;
+  text-align: center;
+  margin-top: 0pt;
+}
+P.Bold {
+  font-weight: bold;
+}
+TABLE{
+  border-collapse: collapse;
+  border: solid 1px #A5BAD5;
+}
+TD {
+  border: solid 1px #A5BAD5;
+  padding: 3px 5px 3px 5px;
+  font-weight: normal;
+  vertical-align:top
+}
+DIV.CAPTION {
+  font-weight: normal;
+  text-align: left;
+}
+TABLE.FigureTable { 
+  border-collapse: collapse;
+  border: 0px;
+  margin: 0px 0px 0px 0px;
+  page-break-inside: avoid;
+}
+TD.FigureTitle {
+  border: 0px;
+  padding: 3px 5px 3px 5px;
+  font-weight: normal;
+  text-align: left;
+}
+TD.FigurePicture {
+  border: 0px;
+  padding: 0px 0px 0px 0px;
+  font-weight: normal;
+  text-align: left;
+}
+TD.Figure3D {
+  border: 1px solid black;
+  padding: 0px 0px 0px 0px;
+  font-weight: normal;
+  text-align: left;
+  vertical-align: top;
+}
+TD.FigureClose3D {
+  border: 0px;
+  padding: 0px 0px 0px 0px;
+  font-weight: normal;
+  text-align: left;
+  vertical-align: top;
+}
+
+
+TD.TDStyle1 {
+  font-size: 1.0em;
+  font-weight: bold;
+  font-style: normal;
+  text-decoration: none;
+  text-align: center;
+  color: #000000;
+  background-color: #d1dcea
+}
+
+TD.TDStyle2 {
+  font-size: 1.0em;
+  font-weight: normal;
+  font-style: normal;
+  text-decoration: none;
+  text-align: left;
+  color: #000000;
+  background-color: #ffffff
+}
+
+TD.TDStyle3 {
+  font-size: 1.0em;
+  font-weight: normal;
+  font-style: normal;
+  text-decoration: none;
+  text-align: center;
+  color: #000000;
+  background-color: #e8eef5
+}
+
+TD.TDStyle4 {
+  font-size: 1.0em;
+  font-weight: normal;
+  font-style: normal;
+  text-decoration: none;
+  text-align: right;
+  color: #000000;
+  background-color: #ffffff
+}
+
+TD.TDStyle5 {
+  font-size: 1.0em;
+  font-weight: normal;
+  font-style: normal;
+  text-decoration: none;
+  text-align: left;
+  color: #000000;
+  background-color: #e8eef5
+}
+
+TD.TDStyle6 {
+  font-size: 1.0em;
+  font-weight: normal;
+  font-style: italic;
+  text-decoration: none;
+  text-align: center;
+  color: #000000;
+  background-color: #d1dcea
+}
+
+TD.TDStyle7 {
+  font-size: 1.0em;
+  font-weight: normal;
+  font-style: normal;
+  text-decoration: none;
+  text-align: center;
+  color: #000000;
+  background-color: #ffffff
+}
+
+TD.TDStyle8 {
+  font-size: 1.0em;
+  font-weight: bold;
+  font-style: normal;
+  text-decoration: none;
+  text-align: center;
+  color: #000000;
+  background-color: #e8eef5
+}
+
+
+</style>
+
+</head>
+<body>
+<p class='Title'><img src='Report/AnsysReportLogo.png' alt='ANSYS Logo'></p>
+<p class='Heading'>Date</p>
+<p class='Title'> 2026/12/28 03:05:14</p>
+<hr>
+<h1>Contents</h1>
+<p><a href="#SECTION1.">1.&nbsp;File Report</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<a href="#TABLE1">Table 1</a>&nbsp;&nbsp;File Information for CFX<br>
+<a href="#SECTION2.">2.&nbsp;Mesh Report</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<a href="#TABLE2">Table 2</a>&nbsp;&nbsp;Mesh Information for CFX<br>
+<a href="#SECTION3.">3.&nbsp;Physics Report</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<a href="#TABLE3">Table 3</a>&nbsp;&nbsp;Domain Physics for CFX<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<a href="#TABLE4">Table 4</a>&nbsp;&nbsp;Boundary Physics for CFX<br>
+<a href="#SECTION4.">4.&nbsp;User Data</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<a href="#FIGURE1">Figure 1</a><br>
+</p>
+<hr>
+
+<h1 style='page-break-before:always'><a id=SECTION1.></a>1.&nbsp;File Report</h1>
+
+<a id=TABLE1></a><DIV CLASS=CAPTION><b>Table 1.</b>&nbsp;&nbsp;File Information for CFX</DIV>
+<TABLE>
+  <TR>
+    <TD CLASS=TDStyle1>Case</TD>
+    <TD CLASS=TDStyle2>CFX</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1>File Path</TD>
+    <TD CLASS=TDStyle2>C:\Users\kal3n\Desktop\Bladegen_files\dp0\CFX\CFX\CFX_002.res</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1>File Date</TD>
+    <TD CLASS=TDStyle2>28 December 2026</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1>File Time</TD>
+    <TD CLASS=TDStyle2>02:44:47 AM</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1>File Type</TD>
+    <TD CLASS=TDStyle2>CFX5</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1>File Version</TD>
+    <TD CLASS=TDStyle2>20.1</TD>
+  </TR>
+</TABLE>
+&nbsp;<br>
+
+<h1 style='page-break-before:always'><a id=SECTION2.></a>2.&nbsp;Mesh Report</h1>
+
+<a id=TABLE2></a><DIV CLASS=CAPTION><b>Table 2.</b>&nbsp;&nbsp;Mesh Information for CFX</DIV>
+<TABLE>
+  <TR>
+    <TD CLASS=TDStyle1>Domain</TD>
+    <TD CLASS=TDStyle1>Nodes</TD>
+    <TD CLASS=TDStyle1>Elements</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle3>Default Domain</TD>
+    <TD CLASS=TDStyle4>316950</TD>
+    <TD CLASS=TDStyle4>297134</TD>
+  </TR>
+</TABLE>
+&nbsp;<br>
+
+<h1 style='page-break-before:always'><a id=SECTION3.></a>3.&nbsp;Physics Report</h1>
+
+<a id=TABLE3></a><DIV CLASS=CAPTION><b>Table 3.</b>&nbsp;&nbsp;Domain Physics for CFX</DIV>
+<TABLE>
+  <TR>
+    <TD CLASS=TDStyle1 colspan="2" >Domain - Default Domain</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Type</TD>
+    <TD CLASS=TDStyle7>Fluid</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Location</TD>
+    <TD CLASS=TDStyle7>Inlet, Outlet, Passage Main</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle6 colspan="2" >Materials</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5 colspan="2" >Water</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fluid Definition</TD>
+    <TD CLASS=TDStyle7>Material Library</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Morphology</TD>
+    <TD CLASS=TDStyle7>Continuous Fluid</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle6 colspan="2" >Settings</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Buoyancy Model</TD>
+    <TD CLASS=TDStyle7>Non Buoyant</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Domain Motion</TD>
+    <TD CLASS=TDStyle7>Rotating</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Angular Velocity</TD>
+    <TD CLASS=TDStyle7> -1.5000e+2 [rev min^-1]</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Axis Definition</TD>
+    <TD CLASS=TDStyle7>Coordinate Axis</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Rotation Axis</TD>
+    <TD CLASS=TDStyle7>Coord 0.3</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Reference Pressure</TD>
+    <TD CLASS=TDStyle7>  1.0000e+0 [atm]</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Heat Transfer Model</TD>
+    <TD CLASS=TDStyle7>Isothermal</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fluid Temperature</TD>
+    <TD CLASS=TDStyle7>  2.5000e+1 [C]</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Turbulence Model</TD>
+    <TD CLASS=TDStyle7>k epsilon</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Turbulent Wall Functions</TD>
+    <TD CLASS=TDStyle7>Scalable</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1 colspan="2" >Domain Interface - Periodic</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Boundary List1</TD>
+    <TD CLASS=TDStyle7>Periodic Side 1</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Boundary List2</TD>
+    <TD CLASS=TDStyle7>Periodic Side 2</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Interface Type</TD>
+    <TD CLASS=TDStyle7>Fluid Fluid</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle6 colspan="2" >Settings</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Interface Models</TD>
+    <TD CLASS=TDStyle7>Rotational Periodicity</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Axis Definition</TD>
+    <TD CLASS=TDStyle7>Coordinate Axis</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Rotation Axis</TD>
+    <TD CLASS=TDStyle7>Coord 0.3</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Mesh Connection</TD>
+    <TD CLASS=TDStyle7>Automatic</TD>
+  </TR>
+</TABLE>
+&nbsp;<br>
+
+<a id=TABLE4></a><DIV CLASS=CAPTION><b>Table 4.</b>&nbsp;&nbsp;Boundary Physics for CFX</DIV>
+<TABLE>
+  <TR>
+    <TD CLASS=TDStyle8>Domain</TD>
+    <TD CLASS=TDStyle8 colspan="2" >Boundaries</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle2 rowspan="50" >Default Domain</TD>
+    <TD CLASS=TDStyle1 colspan="2" >Boundary - Inlet</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Type</TD>
+    <TD CLASS=TDStyle7>INLET</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Location</TD>
+    <TD CLASS=TDStyle7>INBlock INFLOW</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle6 colspan="2" >Settings</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Flow Regime</TD>
+    <TD CLASS=TDStyle7>Subsonic</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Mass And Momentum</TD>
+    <TD CLASS=TDStyle7>Cylindrical Velocity Components</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Velocity Axial Component</TD>
+    <TD CLASS=TDStyle7>  9.3300e+0 [m s^-1]</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Velocity Theta Component</TD>
+    <TD CLASS=TDStyle7>-11.242 [m^2 s^-1] / sqrt(x^2+y^2)</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Velocity r Component</TD>
+    <TD CLASS=TDStyle7>  0.0000e+0 [m s^-1]</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Turbulence</TD>
+    <TD CLASS=TDStyle7>Medium Intensity and Eddy Viscosity Ratio</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1 colspan="2" >Boundary - Periodic Side 1</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Type</TD>
+    <TD CLASS=TDStyle7>INTERFACE</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Location</TD>
+    <TD CLASS=TDStyle7>INBlock PER1, OUTBlock PER1, Passage PER1</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle6 colspan="2" >Settings</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Mass And Momentum</TD>
+    <TD CLASS=TDStyle7>Conservative Interface Flux</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Turbulence</TD>
+    <TD CLASS=TDStyle7>Conservative Interface Flux</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1 colspan="2" >Boundary - Periodic Side 2</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Type</TD>
+    <TD CLASS=TDStyle7>INTERFACE</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Location</TD>
+    <TD CLASS=TDStyle7>INBlock PER2, OUTBlock PER2, Passage PER2</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle6 colspan="2" >Settings</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Mass And Momentum</TD>
+    <TD CLASS=TDStyle7>Conservative Interface Flux</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Turbulence</TD>
+    <TD CLASS=TDStyle7>Conservative Interface Flux</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1 colspan="2" >Boundary - Outlet</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Type</TD>
+    <TD CLASS=TDStyle7>OUTLET</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Location</TD>
+    <TD CLASS=TDStyle7>OUTBlock OUTFLOW</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle6 colspan="2" >Settings</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Flow Regime</TD>
+    <TD CLASS=TDStyle7>Subsonic</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Mass And Momentum</TD>
+    <TD CLASS=TDStyle7>Average Static Pressure</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Pressure Profile Blend</TD>
+    <TD CLASS=TDStyle7>  5.0000e-2</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Relative Pressure</TD>
+    <TD CLASS=TDStyle7>  0.0000e+0 [Pa]</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Pressure Averaging</TD>
+    <TD CLASS=TDStyle7>Average Over Whole Outlet</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1 colspan="2" >Boundary - Blade</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Type</TD>
+    <TD CLASS=TDStyle7>WALL</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Location</TD>
+    <TD CLASS=TDStyle7>BLADE</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle6 colspan="2" >Settings</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Mass And Momentum</TD>
+    <TD CLASS=TDStyle7>No Slip Wall</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Wall Roughness</TD>
+    <TD CLASS=TDStyle7>Smooth Wall</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1 colspan="2" >Boundary - Hub</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Type</TD>
+    <TD CLASS=TDStyle7>WALL</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Location</TD>
+    <TD CLASS=TDStyle7>INBlock HUB, OUTBlock HUB, Passage HUB</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle6 colspan="2" >Settings</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Mass And Momentum</TD>
+    <TD CLASS=TDStyle7>No Slip Wall</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Wall Roughness</TD>
+    <TD CLASS=TDStyle7>Smooth Wall</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1 colspan="2" >Boundary - Shroud</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Type</TD>
+    <TD CLASS=TDStyle7>WALL</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Location</TD>
+    <TD CLASS=TDStyle7>INBlock SHROUD, OUTBlock SHROUD, Passage SHROUD</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle6 colspan="2" >Settings</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Mass And Momentum</TD>
+    <TD CLASS=TDStyle7>No Slip Wall</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Wall Velocity</TD>
+    <TD CLASS=TDStyle7>Counter Rotating Wall</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Wall Roughness</TD>
+    <TD CLASS=TDStyle7>Smooth Wall</TD>
+  </TR>
+</TABLE>
+&nbsp;<br>
+
+<h1 style='page-break-before:always'><a id=SECTION4.></a>4.&nbsp;User Data</h1>
+
+<a id=FIGURE1></a>
+<TABLE class='FigureTable'>
+<TR><TD class='FigureTitle'><b>Figure 1.</b></TD></TR>
+<TR><TD class='FigurePicture'><img src='Report/Figure001.png' alt='Figure 1 - Report/Figure001.png'></TD></TR>
+</TABLE>
+
+
+</body>
+</html>
